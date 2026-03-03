@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="RedBus Automation Suite">
+    <!-- Register Allure TestNG listener globally -->
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="Sample Tests">
+        <classes>
+            <!-- TODO: Replace with your real test classes -->
+            <!-- <class name="RedBusAutomation.tests.YourTestClass"/> -->
+        </classes>
+    </test>
+</suite>
